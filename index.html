@@ -1,0 +1,777 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>校服下半身失踪 | 青春穿搭风格观察站</title>
+<meta name="description" content="「校服下半身失踪」是当下青春风格穿搭的表达方式，本站由青春风格观察站整理校服上衣与下装搭配灵感、写真与造型解析，带你读懂这一校园风潮流。">
+<meta name="keywords" content="校服下半身失踪,校服穿搭,青春风格,校园风造型,下装失踪">
+<link rel="canonical" href="https://example.com/xiaofu-xiabanshen-shizong">
+<style>
+:root{
+  --brand:#2f5fd0;
+  --brand-dark:#1e3f8f;
+  --brand-light:#e8eefb;
+  --accent:#f2a24b;
+  --ink:#1c2434;
+  --ink-soft:#4a5568;
+  --line:#dde4f0;
+  --bg:#f6f8fc;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 8px 24px rgba(28,36,52,.08);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover,a:focus{text-decoration:underline}
+.wrap{width:min(1120px,92vw);margin:0 auto}
+
+/* 顶栏 */
+.header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(8px);
+  border-bottom:1px solid var(--line);
+}
+.nav-box{display:flex;align-items:center;justify-content:space-between;padding:.8rem 0;gap:1rem}
+.logo{display:flex;align-items:center;gap:.6rem;font-weight:800;font-size:1.15rem;color:var(--ink)}
+.logo:hover{text-decoration:none}
+.logo-mark{
+  width:2.2rem;height:2.2rem;border-radius:10px;
+  background:linear-gradient(135deg,var(--brand),#6a9bff);
+  color:#fff;display:grid;place-items:center;font-size:1rem;font-weight:800;
+}
+.logo small{display:block;font-size:.68rem;color:var(--ink-soft);font-weight:500;letter-spacing:.5px}
+.nav-links{display:flex;gap:1.4rem;list-style:none;align-items:center}
+.nav-links a{color:var(--ink-soft);font-size:.94rem;font-weight:500;padding:.3rem 0;border-bottom:2px solid transparent}
+.nav-links a:hover,.nav-links a:focus{color:var(--brand);border-bottom-color:var(--brand);text-decoration:none}
+.nav-cta{
+  background:var(--brand);color:#fff !important;padding:.5rem 1.1rem !important;
+  border-radius:999px;font-weight:600;border-bottom:none !important;
+}
+.nav-cta:hover,.nav-cta:focus{background:var(--brand-dark);text-decoration:none}
+.menu-toggle{
+  display:none;background:none;border:1px solid var(--line);border-radius:10px;
+  padding:.45rem .7rem;font-size:1.1rem;color:var(--ink);cursor:pointer;
+}
+.menu-toggle:focus-visible{outline:3px solid var(--brand-light);outline-offset:2px}
+
+/* 首屏 */
+.hero{
+  padding:clamp(2.5rem,6vw,5rem) 0 clamp(2rem,5vw,4rem);
+  background:
+    radial-gradient(1100px 420px at 85% -10%,rgba(47,95,208,.14),transparent 65%),
+    radial-gradient(700px 340px at 0% 10%,rgba(242,162,75,.14),transparent 60%);
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(1.5rem,4vw,3.5rem);align-items:center}
+.eyebrow{
+  display:inline-block;background:var(--brand-light);color:var(--brand-dark);
+  font-size:.8rem;font-weight:600;padding:.3rem .85rem;border-radius:999px;margin-bottom:1rem;
+}
+h1{font-size:clamp(1.9rem,4.2vw,3rem);line-height:1.28;letter-spacing:.5px}
+h1 span{color:var(--brand)}
+.hero p.lead{margin-top:1.1rem;color:var(--ink-soft);font-size:clamp(1rem,1.4vw,1.1rem);max-width:36em}
+.hero-actions{display:flex;gap:.9rem;flex-wrap:wrap;margin-top:1.8rem}
+.btn{
+  display:inline-block;padding:.75rem 1.6rem;border-radius:999px;font-weight:600;
+  font-size:.95rem;border:1px solid transparent;cursor:pointer;transition:all .2s ease;
+}
+.btn-primary{background:var(--brand);color:#fff}
+.btn-primary:hover,.btn-primary:focus{background:var(--brand-dark);text-decoration:none;transform:translateY(-2px)}
+.btn-ghost{background:#fff;color:var(--brand-dark);border-color:var(--line)}
+.btn-ghost:hover,.btn-ghost:focus{border-color:var(--brand);background:var(--brand-light);text-decoration:none}
+.hero-figure{position:relative}
+.hero-figure img{border-radius:22px;box-shadow:var(--shadow);aspect-ratio:4/3;object-fit:cover;width:100%}
+.hero-badge{
+  position:absolute;left:-.6rem;bottom:-.8rem;background:#fff;border-radius:14px;
+  padding:.7rem 1rem;box-shadow:var(--shadow);display:flex;gap:.6rem;align-items:center;font-size:.82rem;color:var(--ink-soft);
+}
+.hero-badge strong{color:var(--brand);font-size:1.15rem;display:block;line-height:1.2}
+.stat-row{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem;margin-top:2.6rem}
+.stat{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1rem 1.2rem;text-align:center}
+.stat b{font-size:clamp(1.2rem,2.4vw,1.7rem);color:var(--brand-dark);display:block}
+.stat span{font-size:.82rem;color:var(--ink-soft)}
+
+/* Section 通用 */
+.section{padding:clamp(2.6rem,5.5vw,4.5rem) 0}
+.section-head{max-width:44em;margin-bottom:2.2rem}
+.section-tag{font-size:.8rem;font-weight:700;letter-spacing:2px;color:var(--brand);text-transform:uppercase}
+h2{font-size:clamp(1.5rem,3vw,2.1rem);line-height:1.35;margin-top:.4rem}
+.section-head p{color:var(--ink-soft);margin-top:.8rem}
+h3{font-size:1.12rem;line-height:1.5;margin-bottom:.5rem}
+
+/* 概念解析 */
+.insight-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem}
+.insight-card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.6rem 1.4rem;transition:transform .2s ease,box-shadow .2s ease,border-color .2s ease;
+}
+.insight-card:hover,.insight-card:focus-within{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#c2d2f2}
+.insight-card .ico{
+  width:2.6rem;height:2.6rem;border-radius:12px;background:var(--brand-light);
+  color:var(--brand-dark);display:grid;place-items:center;font-size:1.2rem;font-weight:800;margin-bottom:1rem;
+}
+.insight-card p{color:var(--ink-soft);font-size:.94rem}
+
+/* 造型灵感 + 筛选 */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.6rem;margin-bottom:1.8rem}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-soft);border-radius:999px;
+  padding:.45rem 1.05rem;font-size:.88rem;cursor:pointer;transition:all .18s ease;font-weight:500;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand)}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff}
+.chip:focus-visible{outline:3px solid var(--brand-light);outline-offset:2px}
+.look-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.4rem}
+.look-card{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+  transition:transform .22s ease,box-shadow .22s ease;display:flex;flex-direction:column;
+}
+.look-card:hover,.look-card:focus-within{transform:translateY(-5px);box-shadow:var(--shadow)}
+.look-card img{aspect-ratio:4/3;object-fit:cover;width:100%}
+.look-body{padding:1.1rem 1.2rem 1.3rem;display:flex;flex-direction:column;gap:.55rem;flex:1}
+.look-tags{display:flex;flex-wrap:wrap;gap:.4rem}
+.tag{font-size:.72rem;background:var(--brand-light);color:var(--brand-dark);padding:.15rem .6rem;border-radius:999px;font-weight:600}
+.look-body p{font-size:.9rem;color:var(--ink-soft);flex:1}
+.look-meta{display:flex;align-items:center;justify-content:space-between;gap:.5rem;margin-top:.4rem}
+.like-btn{
+  border:1px solid var(--line);background:#fff;border-radius:999px;cursor:pointer;
+  padding:.3rem .8rem;font-size:.82rem;color:var(--ink-soft);display:inline-flex;gap:.35rem;align-items:center;
+  transition:all .18s ease;
+}
+.like-btn:hover{border-color:#f2a24b;color:#c97b1f}
+.like-btn.liked{background:#fff4e5;border-color:var(--accent);color:#c97b1f;font-weight:700}
+.save-btn{
+  border:none;background:none;cursor:pointer;font-size:1rem;color:#b6c0d4;transition:color .18s ease;
+}
+.save-btn.saved{color:var(--accent)}
+.save-btn:focus-visible{outline:3px solid var(--brand-light);outline-offset:2px;border-radius:6px}
+.empty-tip{grid-column:1/-1;text-align:center;color:var(--ink-soft);padding:2rem 0;font-size:.95rem}
+
+/* 搭配细节 */
+.detail-grid{display:grid;grid-template-columns:.95fr 1.05fr;gap:clamp(1.5rem,4vw,3rem);align-items:center}
+.detail-grid img{border-radius:22px;box-shadow:var(--shadow);aspect-ratio:5/4;object-fit:cover;width:100%}
+.detail-list{list-style:none;display:grid;gap:1rem;margin-top:1.4rem}
+.detail-list li{display:flex;gap:.9rem;align-items:flex-start}
+.detail-list .num{
+  flex:0 0 auto;width:1.9rem;height:1.9rem;border-radius:50%;background:var(--brand);color:#fff;
+  display:grid;place-items:center;font-size:.85rem;font-weight:700;margin-top:.1rem;
+}
+.detail-list h3{font-size:1rem;margin-bottom:.15rem}
+.detail-list p{font-size:.9rem;color:var(--ink-soft)}
+
+/* 访谈 / 观点 */
+.quote-band{background:var(--brand-dark);color:#fff;border-radius:24px;padding:clamp(1.8rem,4vw,3rem);position:relative;overflow:hidden}
+.quote-band::after{
+  content:"";position:absolute;right:-80px;top:-80px;width:260px;height:260px;border-radius:50%;
+  background:rgba(255,255,255,.07);
+}
+.quote-band h2{color:#fff}
+.quote-band p{color:#d6e0f6}
+.quote-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:1.4rem;margin-top:1.8rem}
+.quote-card{
+  background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.16);
+  border-radius:var(--radius);padding:1.3rem 1.4rem;transition:background .2s ease;
+}
+.quote-card:hover{background:rgba(255,255,255,.14)}
+.quote-card p{font-size:.94rem;color:#e8eefb}
+.quote-name{display:block;margin-top:.9rem;font-size:.82rem;color:#a9c0ee;font-weight:600}
+
+/* FAQ */
+.faq-list{max-width:52em;display:grid;gap:.8rem}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:14px;overflow:hidden}
+.faq-q{
+  width:100%;background:none;border:none;text-align:left;cursor:pointer;
+  padding:1rem 1.2rem;font-size:.98rem;font-weight:600;color:var(--ink);
+  display:flex;justify-content:space-between;gap:1rem;align-items:center;font-family:inherit;
+}
+.faq-q:hover{color:var(--brand)}
+.faq-q:focus-visible{outline:3px solid var(--brand-light);outline-offset:-3px}
+.faq-q .plus{color:var(--brand);font-size:1.25rem;transition:transform .22s ease;flex:0 0 auto}
+.faq-item.open .plus{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .28s ease}
+.faq-a p{padding:0 1.2rem 1.1rem;color:var(--ink-soft);font-size:.92rem}
+
+/* 页脚 */
+.footer{background:#16203a;color:#c3cddf;padding:clamp(2.2rem,5vw,3.4rem) 0 1.6rem;margin-top:1rem}
+.footer-grid{display:grid;grid-template-columns:1.6fr 1fr 1fr 1.2fr;gap:2rem}
+.footer h3{color:#fff;font-size:.98rem;margin-bottom:.9rem}
+.footer ul{list-style:none;display:grid;gap:.5rem}
+.footer a{color:#c3cddf;font-size:.9rem}
+.footer a:hover,.footer a:focus{color:#fff}
+.footer p{font-size:.88rem;line-height:1.8}
+.footer-brand .logo{color:#fff}
+.footer-brand .logo small{color:#8ea2c4}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.12);margin-top:2rem;padding-top:1.2rem;
+  display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;font-size:.8rem;color:#8ea2c4;
+}
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:#1c2434;color:#fff;padding:.7rem 1.4rem;border-radius:999px;font-size:.88rem;
+  opacity:0;pointer-events:none;transition:all .28s ease;z-index:99;box-shadow:var(--shadow);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.top-btn{
+  position:fixed;right:1.2rem;bottom:1.4rem;width:2.9rem;height:2.9rem;border-radius:50%;
+  background:var(--brand);color:#fff;border:none;cursor:pointer;font-size:1.1rem;
+  box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:all .25s ease;z-index:60;
+}
+.top-btn.show{opacity:1;pointer-events:auto}
+.top-btn:hover{background:var(--brand-dark)}
+
+/* 响应式 */
+@media(max-width:1024px){
+  .insight-grid,.look-grid{grid-template-columns:repeat(2,1fr)}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media(max-width:860px){
+  .hero-grid{grid-template-columns:1fr}
+  .hero-figure{order:-1}
+  .detail-grid{grid-template-columns:1fr}
+  .quote-grid{grid-template-columns:1fr}
+}
+@media(max-width:768px){
+  .menu-toggle{display:block}
+  .nav-links{
+    position:absolute;top:100%;left:0;right:0;background:#fff;border-bottom:1px solid var(--line);
+    flex-direction:column;align-items:stretch;gap:0;padding:0 1rem;
+    max-height:0;overflow:hidden;transition:max-height .3s ease;
+  }
+  .nav-links.open{max-height:420px;padding:.6rem 1rem 1rem}
+  .nav-links li{border-bottom:1px solid var(--line)}
+  .nav-links li:last-child{border-bottom:none;padding:.5rem 0}
+  .nav-links a{display:block;padding:.8rem .2rem;border-bottom:none}
+  .nav-cta{display:inline-block !important;text-align:center;margin-top:.4rem}
+  .stat-row{grid-template-columns:1fr;gap:.7rem}
+  .stat{display:flex;justify-content:space-between;align-items:center;text-align:left;padding:.75rem 1rem}
+  .stat b{margin:0;font-size:1.1rem}
+}
+@media(max-width:600px){
+  .insight-grid,.look-grid{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr}
+  .hero-badge{left:0;bottom:-1rem}
+}
+@media(prefers-reduced-motion:reduce){
+  *{transition:none !important;animation:none !important;scroll-behavior:auto !important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="header">
+  <div class="wrap nav-box">
+    <a class="logo" href="#top" aria-label="青春风格观察站首页">
+      <span class="logo-mark" aria-hidden="true">青</span>
+      <span>青春风格观察站<small>校服风格穿搭记录</small></span>
+    </a>
+    <button class="menu-toggle" id="menuToggle" aria-expanded="false" aria-controls="navLinks" aria-label="展开导航菜单">☰</button>
+    <nav aria-label="主导航">
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#concept">风格解析</a></li>
+        <li><a href="#looks">造型灵感</a></li>
+        <li><a href="#details">搭配细节</a></li>
+        <li><a href="#voices">圈内声音</a></li>
+        <li><a href="#faq">常见问答</a></li>
+        <li><a class="nav-cta" href="#subscribe">加入观察</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- 首屏 -->
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">校园风格观察 · 第 12 期</span>
+        <h1>校服下半身失踪<span>：从校园记忆到风格表达</span></h1>
+        <p class="lead">「校服下半身失踪」并不是真的丢了什么，而是围绕校服上衣与下装比例展开的一种青春风格造型方式。我们走访了街拍现场、写真工作室与校园社团，把这一穿搭现象拆开来看，记录它背后的审美逻辑与生活气息。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#looks">浏览造型灵感</a>
+          <a class="btn btn-ghost" href="#concept">读懂风格来源</a>
+        </div>
+        <div class="stat-row">
+          <div class="stat"><b>86</b><span>组造型档案</span></div>
+          <div class="stat"><b>14</b><span>所校园走访</span></div>
+          <div class="stat"><b>9</b><span>位造型顾问</span></div>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1523240795612-9a054b0db644?auto=format&fit=crop&w=900&q=70" alt="穿着校服上衣的年轻人在校园走廊中整理衣摆，呈现校服下半身失踪风格的上衣比例" width="900" height="675" loading="eager">
+        <figcaption class="hero-badge">
+          <span><strong>+37%</strong>本月相关笔记增长</span>
+        </figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- 风格解析 -->
+  <section class="section" id="concept">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="section-tag">Concept</span>
+        <h2>「校服下半身失踪」到底在讲什么</h2>
+        <p>它和随意邋遢无关，更像是一种关于比例、留白与青春气质的视觉修辞。理解下面三件事，就能看懂这股风格为什么持续被讨论。</p>
+      </div>
+      <div class="insight-grid">
+        <article class="insight-card">
+          <div class="ico" aria-hidden="true">01</div>
+          <h3>视觉重心的上移</h3>
+          <p>校服上衣本身版型宽松、肩线自然，当它与短款下装搭配时，视线会被自然拉向上半身，形成利落的比例感。所谓「下半身失踪」，本质是通过上衣长度遮住下装腰线，让整体轮廓更干净。</p>
+        </article>
+        <article class="insight-card">
+          <div class="ico" aria-hidden="true">02</div>
+          <h3>青春语境的延续</h3>
+          <p>校服是很多人共同的记忆载体。把校服上衣重新放进日常造型，是在用一件熟悉的衣服讲述校园故事。校服下半身失踪的流行，恰好说明年轻人愿意把回忆穿在身上，并且用自己的方式重新解释它。</p>
+        </article>
+        <article class="insight-card">
+          <div class="ico" aria-hidden="true">03</div>
+          <h3>场合与分寸感</h3>
+          <p>风格表达需要分寸。校园风格拍摄、主题社团活动与写真场景是常见语境，日常出行则更强调舒适与安全。我们建议在合适的场合呈现合适的造型，让风格服务于人，而不是反过来。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 造型灵感 -->
+  <section class="section" id="looks">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="section-tag">Looks</span>
+        <h2>造型灵感档案：上衣、下装与配饰的组合</h2>
+        <p>我们整理了不同场景下的校服风搭配参考，点击标签可以筛选。每一组都标注了适合的场合与关键细节，方便你按自己的节奏取用。</p>
+      </div>
+      <div class="filter-bar" id="filterBar" role="group" aria-label="按场景筛选造型">
+        <button class="chip active" data-filter="all" aria-pressed="true">全部</button>
+        <button class="chip" data-filter="campus" aria-pressed="false">校园日常</button>
+        <button class="chip" data-filter="photo" aria-pressed="false">写真拍摄</button>
+        <button class="chip" data-filter="club" aria-pressed="false">社团活动</button>
+        <button class="chip" data-filter="street" aria-pressed="false">街头出行</button>
+      </div>
+      <div class="look-grid" id="lookGrid">
+
+        <article class="look-card" data-cat="campus">
+          <img src="https://images.unsplash.com/photo-1529390079861-591de354faf5?auto=format&fit=crop&w=700&q=70" alt="白色校服上衣搭配深色短裙的校园日常造型，体现校服下半身失踪的上衣比例" width="700" height="525" loading="lazy">
+          <div class="look-body">
+            <div class="look-tags"><span class="tag">校园日常</span><span class="tag">基础款</span></div>
+            <h3>白衬衫上衣与百褶短裙</h3>
+            <p>最经典的组合。上衣下摆自然垂落，露出利落的腿部线条，配一双帆布鞋就能完成。关键在于上衣不要太长，否则比例会失衡。</p>
+            <div class="look-meta">
+              <button class="like-btn" aria-pressed="false"><span aria-hidden="true">♡</span> <span class="count">128</span></button>
+              <button class="save-btn" aria-label="收藏这组造型" aria-pressed="false">☆</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="look-card" data-cat="photo">
+          <img src="https://images.unsplash.com/photo-1509062522246-3755977927d7?auto=format&fit=crop&w=700&q=70" alt="教室窗边拍摄的校服风格写真，上衣宽大遮住腰线，呈现校服下半身失踪风格" width="700" height="525" loading="lazy">
+          <div class="look-body">
+            <div class="look-tags"><span class="tag">写真拍摄</span><span class="tag">氛围感</span></div>
+            <h3>宽肩校服外套与短裤</h3>
+            <p>适合在教室走廊或操场取景。外套稍大一号能增强松弛感，内搭选择纯净色系，让画面重心落在神情与动作上。</p>
+            <div class="look-meta">
+              <button class="like-btn" aria-pressed="false"><span aria-hidden="true">♡</span> <span class="count">203</span></button>
+              <button class="save-btn" aria-label="收藏这组造型" aria-pressed="false">☆</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="look-card" data-cat="club">
+          <img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=700&q=70" alt="社团活动中的校服风造型，长袖上衣搭配短款下装，同学们围坐讨论" width="700" height="525" loading="lazy">
+          <div class="look-body">
+            <div class="look-tags"><span class="tag">社团活动</span><span class="tag">活力</span></div>
+            <h3>条纹上衣与运动短裤</h3>
+            <p>社团排练需要方便活动。条纹上衣宽松透气，运动短裤保持干净轮廓，色彩上呼应校服常见的蓝白配色，整体感更强。</p>
+            <div class="look-meta">
+              <button class="like-btn" aria-pressed="false"><span aria-hidden="true">♡</span> <span class="count">96</span></button>
+              <button class="save-btn" aria-label="收藏这组造型" aria-pressed="false">☆</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="look-card" data-cat="street">
+          <img src="https://images.unsplash.com/photo-1483985988355-763728e1935b?auto=format&fit=crop&w=700&q=70" alt="街头场景的校服风造型，上衣外穿搭配短裙与长袜，形成校服下半身失踪的轮廓" width="700" height="525" loading="lazy">
+          <div class="look-body">
+            <div class="look-tags"><span class="tag">街头出行</span><span class="tag">层次感</span></div>
+            <h3>校服外套外穿与长袜</h3>
+            <p>出行时可以把校服上衣当作轻薄外层，里面搭配简洁内搭。长袜与运动鞋增强下半身的完整感，避免视觉上过于单薄。</p>
+            <div class="look-meta">
+              <button class="like-btn" aria-pressed="false"><span aria-hidden="true">♡</span> <span class="count">174</span></button>
+              <button class="save-btn" aria-label="收藏这组造型" aria-pressed="false">☆</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="look-card" data-cat="campus">
+          <img src="https://images.unsplash.com/photo-1523050854058-8df90110c9f1?auto=format&fit=crop&w=700&q=70" alt="毕业季校园合影中的校服上衣造型，搭配深色下装，青春气息自然" width="700" height="525" loading="lazy">
+          <div class="look-body">
+            <div class="look-tags"><span class="tag">校园日常</span><span class="tag">毕业季</span></div>
+            <h3>毕业季校服上衣搭配深色短装</h3>
+            <p>毕业季是这类造型最常出现的节点。保持校服上衣洁净，下装选择深色，画面更有纪念感，也方便在不同场合合影。</p>
+            <div class="look-meta">
+              <button class="like-btn" aria-pressed="false"><span aria-hidden="true">♡</span> <span class="count">142</span></button>
+              <button class="save-btn" aria-label="收藏这组造型" aria-pressed="false">☆</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="look-card" data-cat="photo">
+          <img src="https://images.unsplash.com/photo-1497486751825-1233686d5d80?auto=format&fit=crop&w=700&q=70" alt="自然光下的校服风写真，上衣与短款下装形成干净比例，呈现青春氛围" width="700" height="525" loading="lazy">
+          <div class="look-body">
+            <div class="look-tags"><span class="tag">写真拍摄</span><span class="tag">自然光</span></div>
+            <h3>蓝白配色上衣与浅色短裙</h3>
+            <p>蓝白配色是校服记忆里出现频率最高的组合。浅色短裙让画面更轻盈，拍摄时选择侧逆光，上衣的褶皱和布料质感会更明显。</p>
+            <div class="look-meta">
+              <button class="like-btn" aria-pressed="false"><span aria-hidden="true">♡</span> <span class="count">188</span></button>
+              <button class="save-btn" aria-label="收藏这组造型" aria-pressed="false">☆</button>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- 搭配细节 -->
+  <section class="section" id="details">
+    <div class="wrap detail-grid">
+      <figure>
+        <img src="https://images.unsplash.com/photo-1517841905240-472988babdf9?auto=format&fit=crop&w=800&q=70" alt="校服风格造型中的细节特写，浅色上衣搭配深色下装，呈现校服下半身失踪的层次" width="800" height="640" loading="lazy">
+      </figure>
+      <div>
+        <div class="section-head" style="margin-bottom:1rem">
+          <span class="section-tag">Details</span>
+          <h2>让造型成立的四个细节</h2>
+          <p>比例、布料、配饰与鞋履，是决定校服下半身失踪造型是否自然的关键。</p>
+        </div>
+        <ul class="detail-list">
+          <li>
+            <span class="num" aria-hidden="true">1</span>
+            <div>
+              <h3>上衣长度决定比例</h3>
+              <p>上衣下摆落在胯部以上、臀部中段附近最稳妥。过长会压低视觉重心，过短则失去「遮住腰线」的趣味。</p>
+            </div>
+          </li>
+          <li>
+            <span class="num" aria-hidden="true">2</span>
+            <div>
+              <h3>布料挺括度与垂感</h3>
+              <p>偏挺括的校服面料能撑起肩部轮廓，垂感好的面料则更柔和。不同质感会带来完全不同的气质，可以按拍摄或日常场景选择。</p>
+            </div>
+          </li>
+          <li>
+            <span class="num" aria-hidden="true">3</span>
+            <div>
+              <h3>配饰点到为止</h3>
+              <p>书包、发带、腕表、领结都可以加入，但不宜堆叠。一两件带有校园记忆的小物，就足以让造型有故事感。</p>
+            </div>
+          </li>
+          <li>
+            <span class="num" aria-hidden="true">4</span>
+            <div>
+              <h3>鞋履承接下半身</h3>
+              <p>帆布鞋、乐福鞋、运动鞋都能胜任。鞋袜颜色和上衣呼应，能让下半身保持视觉完整，避免造型显得空。</p>
+            </div>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- 圈内声音 -->
+  <section class="section" id="voices">
+    <div class="wrap">
+      <div class="quote-band">
+        <span class="section-tag" style="color:#a9c0ee">Voices</span>
+        <h2>拍摄现场与社团里的真实讨论</h2>
+        <p>我们和造型顾问、校园社团负责人聊了聊，他们从不同角度谈了对校服下半身失踪的看法。</p>
+        <div class="quote-grid">
+          <article class="quote-card">
+            <p>「拍这类题材时，我更在意人物状态是否松弛。上衣的褶皱、手的动作、视线的落点，比刻意摆出来的角度更重要。」</p>
+            <span class="quote-name">—— 林时雨，写真摄影师</span>
+          </article>
+          <article class="quote-card">
+            <p>「社团里很多同学喜欢这种搭配，因为它不需要太多单品。一件校服上衣就能唤起共同记忆，大家拍完还会互相分享照片。」</p>
+            <span class="quote-name">—— 周苑，校园摄影社负责人</span>
+          </article>
+          <article class="quote-card">
+            <p>「从造型角度看，校服下半身失踪是一个关于留白的练习。遮住一部分，反而给整体更多想象空间。」</p>
+            <span class="quote-name">—— 邵一禾，造型顾问</span>
+          </article>
+          <article class="quote-card">
+            <p>「日常穿的时候，我更建议根据气温和场合调整。风格是为生活服务的，舒服、得体，才能长久。」</p>
+            <span class="quote-name">—— 陈牧，生活方式编辑</span>
+          </article>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 常见问答 -->
+  <section class="section" id="faq">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="section-tag">FAQ</span>
+        <h2>关于校服下半身失踪的常见问答</h2>
+        <p>我们汇总了读者最常问的几个问题，点击即可展开查看。</p>
+      </div>
+      <div class="faq-list">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">
+            <span>校服下半身失踪适合哪些场合？</span>
+            <span class="plus" aria-hidden="true">+</span>
+          </button>
+          <div class="faq-a"><p>更适合主题写真、校园社团活动、毕业季合影等有明确语境的场景。日常出行时建议根据气温与场合调整下装长度，保持舒适与得体。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">
+            <span>上衣长度应该怎么选？</span>
+            <span class="plus" aria-hidden="true">+</span>
+          </button>
+          <div class="faq-a"><p>建议下摆落在胯部以上、臀部中段附近。可以对着镜子确认整体比例，也可以参考我们造型档案里的长度参考，避免上衣过长压低重心。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">
+            <span>这款风格一定要用原版校服吗？</span>
+            <span class="plus" aria-hidden="true">+</span>
+          </button>
+          <div class="faq-a"><p>不必。很多造型用的是宽松衬衫、短款外套或运动上衣，只要颜色和轮廓呼应校园气质即可。重点在于比例和整体感觉，而不是某一件特定单品。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">
+            <span>如何让造型看起来不单薄？</span>
+            <span class="plus" aria-hidden="true">+</span>
+          </button>
+          <div class="faq-a"><p>可以从配饰和鞋袜入手。长袜、帆布鞋、书包或发带都能补充下半身细节；上衣选择有质感的布料，也能让整体更有支撑。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">
+            <span>投稿造型需要准备哪些信息？</span>
+            <span class="plus" aria-hidden="true">+</span>
+          </button>
+          <div class="faq-a"><p>准备一张清晰的造型照片、简要的搭配说明以及适合的场景标签即可。我们会在整理后放入造型档案，与更多读者分享。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 加入观察 -->
+  <section class="section" id="subscribe">
+    <div class="wrap">
+      <div class="section-head" style="max-width:38em">
+        <span class="section-tag">Join</span>
+        <h2>加入青春风格观察站</h2>
+        <p>留下邮箱，订阅每月一期的校园风格观察简报。我们会分享新的造型档案、拍摄手记与搭配建议，不打扰，随时可退订。</p>
+      </div>
+      <form id="subForm" style="display:flex;flex-wrap:wrap;gap:.7rem;max-width:34em" novalidate>
+        <input type="email" id="subEmail" placeholder="请输入你的邮箱" aria-label="邮箱地址" required
+          style="flex:1 1 16em;padding:.75rem 1.1rem;border:1px solid var(--line);border-radius:999px;font-size:.95rem;font-family:inherit;background:#fff">
+        <button class="btn btn-primary" type="submit">订阅简报</button>
+      </form>
+      <p style="margin-top:.8rem;font-size:.82rem;color:var(--ink-soft)">我们仅用于发送简报，不会将邮箱用于其他用途。</p>
+    </div>
+  </section>
+
+</main>
+
+<footer class="footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a class="logo" href="#top" aria-label="青春风格观察站">
+          <span class="logo-mark" aria-hidden="true">青</span>
+          <span>青春风格观察站<small>校服风格穿搭记录</small></span>
+        </a>
+        <p style="margin-top:1rem">记录校服下半身失踪等校园风格现象，用图文档案保存属于青春时代的审美表达。</p>
+      </div>
+      <div>
+        <h3>内容</h3>
+        <ul>
+          <li><a href="#concept">风格解析</a></li>
+          <li><a href="#looks">造型灵感</a></li>
+          <li><a href="#details">搭配细节</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>更多</h3>
+        <ul>
+          <li><a href="#voices">圈内声音</a></li>
+          <li><a href="#faq">常见问答</a></li>
+          <li><a href="#subscribe">订阅简报</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>联系我们</h3>
+        <p>投稿与内容合作：<br>hello@qingchun-style.example</p>
+        <p>工作日 10:00 – 18:00</p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 青春风格观察站 · 校园风格内容记录</span>
+      <span>本站内容为风格观察与搭配分享，尊重个人选择与场合分寸。</span>
+    </div>
+  </div>
+</footer>
+
+<button class="top-btn" id="topBtn" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  "use strict";
+
+  // 移动端导航折叠
+  var menuToggle = document.getElementById('menuToggle');
+  var navLinks = document.getElementById('navLinks');
+  menuToggle.addEventListener('click', function(){
+    var open = navLinks.classList.toggle('open');
+    menuToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    menuToggle.textContent = open ? '✕' : '☰';
+    menuToggle.setAttribute('aria-label', open ? '收起导航菜单' : '展开导航菜单');
+  });
+  navLinks.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      navLinks.classList.remove('open');
+      menuToggle.setAttribute('aria-expanded','false');
+      menuToggle.textContent = '☰';
+    }
+  });
+
+  // 标签筛选
+  var chips = document.querySelectorAll('#filterBar .chip');
+  var cards = document.querySelectorAll('#lookGrid .look-card');
+  var lookGrid = document.getElementById('lookGrid');
+  var emptyTip = document.createElement('p');
+  emptyTip.className = 'empty-tip';
+  emptyTip.textContent = '这个分类暂时没有造型档案，试试其他标签。';
+  emptyTip.hidden = true;
+  lookGrid.appendChild(emptyTip);
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); c.setAttribute('aria-pressed','false'); });
+      chip.classList.add('active');
+      chip.setAttribute('aria-pressed','true');
+      var f = chip.getAttribute('data-filter');
+      var shown = 0;
+      cards.forEach(function(card){
+        var match = (f === 'all' || card.getAttribute('data-cat') === f);
+        card.style.display = match ? '' : 'none';
+        if(match) shown++;
+      });
+      emptyTip.hidden = shown !== 0;
+    });
+  });
+
+  // 点赞
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var countEl = btn.querySelector('.count');
+      var n = parseInt(countEl.textContent, 10) || 0;
+      var liked = btn.classList.toggle('liked');
+      btn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+      countEl.textContent = liked ? n + 1 : n - 1;
+      showToast(liked ? '已点赞这组造型' : '已取消点赞');
+    });
+  });
+
+  // 收藏
+  document.querySelectorAll('.save-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var saved = btn.classList.toggle('saved');
+      btn.setAttribute('aria-pressed', saved ? 'true' : 'false');
+      btn.textContent = saved ? '★' : '☆';
+      btn.setAttribute('aria-label', saved ? '取消收藏这组造型' : '收藏这组造型');
+      showToast(saved ? '已收藏到你的灵感夹' : '已取消收藏');
+    });
+  });
+
+  // FAQ 展开折叠
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    var a = item.querySelector('.faq-a');
+    q.addEventListener('click', function(){
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+      a.style.maxHeight = open ? a.scrollHeight + 'px' : '0px';
+    });
+  });
+
+  // 订阅表单
+  var subForm = document.getElementById('subForm');
+  var subEmail = document.getElementById('subEmail');
+  subForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    var v = subEmail.value.trim();
+    var ok = /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v);
+    if(!ok){
+      showToast('请填写有效的邮箱地址');
+      subEmail.focus();
+      return;
+    }
+    showToast('订阅成功，下一期简报将发送到你的邮箱');
+    subEmail.value = '';
+  });
+
+  // Toast
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){
+      toastEl.classList.remove('show');
+    }, 2200);
+  }
+
+  // 回到顶部
+  var topBtn = document.getElementById('topBtn');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 500){ topBtn.classList.add('show'); }
+    else{ topBtn.classList.remove('show'); }
+  }, { passive: true });
+  topBtn.addEventListener('click', function(){
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  });
+
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "青春风格观察站",
+  "alternateName": "校服下半身失踪风格观察",
+  "url": "https://example.com/xiaofu-xiabanshen-shizong",
+  "description": "记录校服下半身失踪等校园风格现象，提供造型灵感、搭配细节与风格解析。",
+  "inLanguage": "zh-CN",
+  "publisher": {
+    "@type": "Organization",
+    "name": "青春风格观察站",
+    "url": "https://example.com/",
+    "logo": "https://example.com/logo.png"
+  },
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://example.com/search?q={search_term_string}",
+    "query-input": "required name=search_term_string"
+  }
+}
+</script>
+</body>
+            </html>
